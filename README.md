@@ -42,3 +42,4 @@ The backend expects MongoDB running locally at `mongodb://127.0.0.1:27017/part_t
 
 ## 📄 License
 This project is licensed under the [MIT License](LICENSE).
+# part-time-job-portal
